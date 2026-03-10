@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.3.xsd">
+
+    <changeSet id="004-update-employee-data" author="omeralkan">
+
+        <update tableName="employees">
+            <column name="department" value="Engineering"/>
+            <column name="updated_by" value="admin_kaan"/>
+            <column name="updated_date" valueComputed="CURRENT_TIMESTAMP"/>
+
+            <where>first_name = 'Ali' AND last_name = 'Yılmaz'</where>
+        </update>
+
+    </changeSet>
+
+</databaseChangeLog>
